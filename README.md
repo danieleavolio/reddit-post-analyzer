@@ -1,13 +1,13 @@
 # Reddit Post Analyzer
 
-[![CI](https://github.com/danieleavolio/RedditTool/actions/workflows/ci.yml/badge.svg)](https://github.com/danieleavolio/RedditTool/actions/workflows/ci.yml)
+[![CI](https://github.com/danieleavolio/reddit-post-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/danieleavolio/reddit-post-analyzer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Collect Reddit posts and comments into a local database, explore them, analyze them and turn
 them into clean, reproducible datasets.** Use it from the command line, from a terminal UI or from
 a web UI: one core, three interfaces.
 
-Italiano: [README.it.md](README.it.md) · Docs: <https://danieleavolio.github.io/RedditTool/>
+Italiano: [README.it.md](README.it.md) · Docs: <https://danieleavolio.github.io/reddit-post-analyzer/>
 
 ![The terminal UI: dashboard, new collection, post browser, recipe editor and analysis](docs/assets/tui.gif)
 
@@ -66,13 +66,13 @@ You need Python 3.11 or newer. The package is not on PyPI yet, so install it str
 The recommended way is [uv](https://docs.astral.sh/uv/), on Windows, macOS and Linux:
 
 ```bash
-uv tool install "reddit-post-analyzer[tui,gui,nlp] @ git+https://github.com/danieleavolio/RedditTool"
+uv tool install "reddit-post-analyzer[tui,gui,nlp] @ git+https://github.com/danieleavolio/reddit-post-analyzer"
 ```
 
 This puts the `rpa` command on your PATH. Open a **new terminal** and run `rpa --version`.
 To update later: `uv tool upgrade reddit-post-analyzer`.
 
-Prefer pip? `pip install "reddit-post-analyzer[tui,gui,nlp] @ git+https://github.com/danieleavolio/RedditTool"`
+Prefer pip? `pip install "reddit-post-analyzer[tui,gui,nlp] @ git+https://github.com/danieleavolio/reddit-post-analyzer"`
 works too, but on Windows the `rpa` command may not be found because pip's `Scripts` folder is not
 on your PATH. In that case run it as `python -m reddit_analyzer` (same arguments as `rpa`).
 
@@ -94,7 +94,7 @@ the install command above (for example `[tui]`).
 <summary>Install from source (to contribute)</summary>
 
 ```bash
-git clone https://github.com/danieleavolio/RedditTool && cd RedditTool
+git clone https://github.com/danieleavolio/reddit-post-analyzer && cd reddit-post-analyzer
 uv sync --all-extras
 uv run pytest
 uv run rpa --help        # run the tool from the checkout, without installing it
@@ -395,7 +395,7 @@ Back up by copying `reddit.db`.
 instead of `rpa`, or `uv run rpa` from a clone of the repository.
 
 **`rpa tui` / `rpa gui` says an extra is missing.** Reinstall with that extra in the brackets,
-for example `uv tool install --force "reddit-post-analyzer[tui,gui,nlp] @ git+https://github.com/danieleavolio/RedditTool"`.
+for example `uv tool install --force "reddit-post-analyzer[tui,gui,nlp] @ git+https://github.com/danieleavolio/reddit-post-analyzer"`.
 
 **Exit code 3, "credentials missing or rejected".** Run `rpa auth login` again, then
 `rpa auth test`. Check the redirect URI is exactly `http://localhost:8080`.

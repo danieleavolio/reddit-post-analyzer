@@ -38,10 +38,10 @@ hf = ["datasets"]
 ai = ["anthropic"]
 
 [project.urls]
-Homepage = "https://github.com/danieleavolio/RedditTool"
-Documentation = "https://danieleavolio.github.io/RedditTool/"
-Issues = "https://github.com/danieleavolio/RedditTool/issues"
-Changelog = "https://github.com/danieleavolio/RedditTool/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/danieleavolio/reddit-post-analyzer"
+Documentation = "https://danieleavolio.github.io/reddit-post-analyzer/"
+Issues = "https://github.com/danieleavolio/reddit-post-analyzer/issues"
+Changelog = "https://github.com/danieleavolio/reddit-post-analyzer/blob/main/CHANGELOG.md"
 
 [project.scripts]
 rpa = "reddit_analyzer.cli.main:app"

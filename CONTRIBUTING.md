@@ -6,7 +6,7 @@ Issues labelled `good first issue` are a good place to start.
 ## Setup
 
 ```bash
-git clone https://github.com/danieleavolio/RedditTool && cd RedditTool
+git clone https://github.com/danieleavolio/reddit-post-analyzer && cd reddit-post-analyzer
 uv sync --all-extras        # the dev group (pytest, ruff, textual, streamlit...) comes with it
 uv run pytest               # offline: no Reddit credentials needed
 uv run ruff check . && uv run ruff format --check .

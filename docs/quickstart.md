@@ -6,7 +6,7 @@ The package is not on PyPI yet: install it from GitHub with [uv](https://docs.as
 (Windows, macOS, Linux), then open a **new terminal**:
 
 ```bash
-uv tool install "reddit-post-analyzer[tui,gui,nlp] @ git+https://github.com/danieleavolio/RedditTool"
+uv tool install "reddit-post-analyzer[tui,gui,nlp] @ git+https://github.com/danieleavolio/reddit-post-analyzer"
 rpa --version
 ```
 
