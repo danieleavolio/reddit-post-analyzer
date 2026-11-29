@@ -1,8 +1,8 @@
 site_name: Reddit Post Analyzer
 site_description: Collect Reddit content locally, build reproducible datasets and analyze them.
-site_url: https://danieleavolio.github.io/RedditTool/
-repo_url: https://github.com/danieleavolio/RedditTool
-repo_name: danieleavolio/RedditTool
+site_url: https://danieleavolio.github.io/reddit-post-analyzer/
+repo_url: https://github.com/danieleavolio/reddit-post-analyzer
+repo_name: danieleavolio/reddit-post-analyzer
 
 theme:
   name: material
